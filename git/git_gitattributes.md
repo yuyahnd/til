@@ -248,4 +248,5 @@ Git は、クリーニングまたは汚れを除去する必要がある最初�
 
 ```bash
 packet:          git> command=smudge
+packet:          git> pathname=path/testfile.dat
 ```
