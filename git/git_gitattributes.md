@@ -251,4 +251,5 @@ packet:          git> command=smudge
 packet:          git> pathname=path/testfile.dat
 packet:          git> 0000
 packet:          git> CONTENT
+packet:          git> 0000
 ```
