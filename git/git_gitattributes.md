@@ -261,4 +261,5 @@ packet:          git> 0000
 packet:          git< status=success
 packet:          git< 0000
 packet:          git< SMUDGED_CONTENT
+packet:          git< 0000
 ```
