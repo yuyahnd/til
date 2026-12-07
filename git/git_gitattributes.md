@@ -262,4 +262,5 @@ packet:          git< status=success
 packet:          git< 0000
 packet:          git< SMUDGED_CONTENT
 packet:          git< 0000
+packet:          git< 0000  # empty list, keep "status=success" unchanged!
 ```
