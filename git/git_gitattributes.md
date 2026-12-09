@@ -264,3 +264,5 @@ packet:          git< SMUDGED_CONTENT
 packet:          git< 0000
 packet:          git< 0000  # empty list, keep "status=success" unchanged!
 ```
+
+結果の内容が空である場合、フィルターは「成功」ステータスを返し、かつ、内容が空であることを示すフラッシュパケットを送信することが求められる。
