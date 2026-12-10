@@ -269,4 +269,5 @@ packet:          git< 0000  # empty list, keep "status=success" unchanged!
 
 ```bssh
 packet:          git< status=success
+packet:          git< 0000
 ```
