@@ -276,3 +276,7 @@ packet:          git< 0000  # empty list, keep "status=success" unchanged!
 ```
 
 フィルタがコンテンツを処理できない、または処理したくない場合は、「エラー」ステータスで応答することが期待されます。
+
+```bash
+packet:          git< status=error
+```
