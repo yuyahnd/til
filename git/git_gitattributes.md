@@ -281,3 +281,5 @@ packet:          git< 0000  # empty list, keep "status=success" unchanged!
 packet:          git< status=error
 packet:          git< 0000
 ```
+
+処理中にフィルターでエラーが発生した場合、コンテンツが（部分的または完全に）送信された後に、「error」というステータスを送信することができる。
