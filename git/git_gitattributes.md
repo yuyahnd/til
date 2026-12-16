@@ -279,4 +279,5 @@ packet:          git< 0000  # empty list, keep "status=success" unchanged!
 
 ```bash
 packet:          git< status=error
+packet:          git< 0000
 ```
