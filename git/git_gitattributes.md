@@ -288,4 +288,5 @@ packet:          git< 0000
 ```bash
 packet:          git< status=success
 packet:          git< 0000
+packet:          git< HALF_WRITTEN_ERRONEOUS_CONTENT
 ```
