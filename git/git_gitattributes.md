@@ -291,4 +291,5 @@ packet:          git< 0000
 packet:          git< HALF_WRITTEN_ERRONEOUS_CONTENT
 packet:          git< 0000
 packet:          git< status=error
+packet:          git< 0000
 ```
