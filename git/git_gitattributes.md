@@ -298,4 +298,5 @@ packet:          git< 0000
 
 ```bash
 packet:          git< status=abort
+packet:          git< 0000
 ```
