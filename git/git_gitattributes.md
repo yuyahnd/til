@@ -300,3 +300,5 @@ packet:          git< 0000
 packet:          git< status=abort
 packet:          git< 0000
 ```
+
+「error」や「abort」といったステータスが設定された場合でも、Gitはフィルタープロセスを停止したり再起動したりすることはありません。ただし、Gitは `filter.<driver>.required` フラグに基づいて終了コードを設定します。これは `filter.<driver>.clean` や `filter.<driver>.smudge` の仕組みにおける挙動を模したものです。
