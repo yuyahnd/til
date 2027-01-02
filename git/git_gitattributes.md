@@ -312,4 +312,5 @@ packet:          git< 0000
 ```bash
 packet:          git> command=smudge
 packet:          git> pathname=path/testfile.dat
+packet:          git> can-delay=1
 ```
